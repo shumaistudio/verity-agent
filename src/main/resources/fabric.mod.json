@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "verity_agent",
+  "version": "${version}",
+  "name": "Verity Agent",
+  "description": "A friendly AI helper friend. No horror. / AI搭載のお助けフレンド（ホラー要素なし）\n3D model \"Verity\" by Natixx, CC BY 4.0\n3D model \"Minecraft Verity Box\" by Jojojossy76, CC BY 4.0",
+  "icon": "assets/verity_agent/icon.png",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.verityagent.VerityMod"],
+    "client": ["dev.verityagent.client.VerityClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
